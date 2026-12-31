@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 *.pyo
@@ -10,15 +10,14 @@ venv/
 .env.*
 !.env.example
 
-# Local data and generated indexes (may contain business documents)
-data/
-vector_store/
+# Synthetic policy samples and generated ChromaDB state are intentional demo fixtures
 audit_data/
 logs/
 *.log
 *.db
 *.sqlite
 *.sqlite3
+!vector_store/chroma.sqlite3
 
 # Editor and generated test output
 .vscode/
