@@ -1,0 +1,17 @@
+﻿# Core application
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+
+# RAG and document processing
+chromadb
+pypdf
+python-docx
+
+# Ollama integration
+ollama
+
+# Testing
+pytest
+httpx

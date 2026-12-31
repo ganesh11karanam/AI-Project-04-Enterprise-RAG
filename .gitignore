@@ -1,0 +1,34 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local data and generated indexes (may contain business documents)
+data/
+vector_store/
+audit_data/
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor and generated test output
+.vscode/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
